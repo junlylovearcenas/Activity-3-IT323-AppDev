@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petals & Pine | Boutique Florist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="#home" class="logo-container">
+            <svg class="logo-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="45" fill="none" stroke="#6b8e23" stroke-width="2" stroke-dasharray="4 2"/>
+                <path d="M50 80 V40" stroke="#6b8e23" stroke-width="3" stroke-linecap="round"/>
+                <path d="M50 70 L35 60 M50 60 L65 50" stroke="#6b8e23" stroke-width="2" stroke-linecap="round"/>
+                <path d="M50 40 C30 40 30 15 50 15 C70 15 70 40 50 40Z" fill="#d4a5a5" opacity="0.9"/>
+                <path d="M50 40 C65 40 85 30 75 15 C65 5 50 20 50 40Z" fill="#e8c3c3" opacity="0.8"/>
+                <path d="M50 40 C35 40 15 30 25 15 C35 5 50 20 50 40Z" fill="#e8c3c3" opacity="0.8"/>
+                <circle cx="50" cy="30" r="4" fill="#fff" opacity="0.6"/>
+            </svg>
+            <div class="logo-text-group">
+                <span class="logo-main">Petals</span>
+                <span class="logo-sub">Boutique Florist</span>
+            </div>
+        </a>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#services">Bouquets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero-container" id="home">
+        <div class="slideshow">
+            <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1920&q=80');">
+                <div class="hero-content">
+                    <h2>Fresh Blooms for Every Occasion</h2>
+                    <p>Hand-picked, sustainably sourced, and delivered with love.</p>
+                    <a href="#services" class="btn-main">Shop the Collection</a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=1920&q=80');">
+                <div class="hero-content">
+                    <h2>The Morning Blush</h2>
+                    <p>Our signature peonies are now in season.</p>
+                    <a href="#contact" class="btn-main">Contact us</a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=1920&q=80');">
+                <div class="hero-content">
+                    <h2>Wild & Free</h2>
+                    <p>Order a custom wildflower arrangement today.</p>
+                    <a href="#contact" class="btn-main">Custom Order</a>
+                </div>
+            </div>
+            <button class="prev" type="button" aria-label="Previous slide" onclick="changeSlide(-1)">&#10094;</button>
+            <button class="next" type="button" aria-label="Next slide" onclick="changeSlide(1)">&#10095;</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="about" class="section-padding">
+            <h2 class="section-title">Our Story</h2>
+            <p class="about-text">Founded in a small garden shed, <strong>Petals & Pine</strong> was born out of a love for wild, natural arrangements. We believe that flowers aren't just decorations—they are a way to share feelings when words aren't enough.</p>
+        </section>
+
+        <section id="services" class="section-padding">
+            <h2 class="section-title">Our Favorites</h2>
+            <div class="services-grid">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=400&q=80" alt="Rose" class="card-img">
+                    <h3>The Morning Blush</h3>
+                    <p>A soft mix of pink peonies and ranunculus.</p>
+                    <span class="price">$45.00</span>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=400&q=80" alt="Wildflower" class="card-img">
+                    <h3>Wild Meadow</h3>
+                    <p>Lavender, eucalyptus, and seasonal blooms.</p>
+                    <span class="price">$38.00</span>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1596438459194-f275f413d6ff?auto=format&fit=crop&w=400&q=80" alt="Wedding" class="card-img">
+                    <h3>Everlasting Love</h3>
+                    <p>Timeless white roses with elegant greenery.</p>
+                    <span class="price">$55.00</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section-padding">
+            <h2 class="section-title">Visit or Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-info-card">
+                    <div class="contact-item">
+                        <span class="contact-label">Email</span>
+                        <a href="mailto:junlylovearcenas@gmail.com" class="contact-value">junlylovearcenas@gmail.com</a>
+                    </div>
+
+                    <div class="contact-item">
+                        <span class="contact-label">Phone</span>
+                        <a href="tel:09987645321" class="contact-value">09987645321</a>
+                    </div>
+
+                    <div class="contact-item">
+                        <span class="contact-label">Address</span>
+                        <p class="contact-value">Purok 2, Senor, Sinacaban, Misamis Occidental 7203</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Petals Boutique. JUNLY.</p>
+    </footer>
+
+  <script src="script.js" defer></script>
+
+</body>
+</html>
